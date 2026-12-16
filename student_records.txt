@@ -1,0 +1,6 @@
+Database Fundamentals and Systems
+
+Experiment 12
+Topic: MySQL Variables, Stored Procedures and Cursors
+
+Practical work completed using MySQL Workbench.
